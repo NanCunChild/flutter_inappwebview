@@ -1,3 +1,9 @@
+# 🚨 **重要提示 | IMPORTANT**
+>
+> **⚠️ 此代码仓已归档。新地址请访问 [flutter_inappwebview](https://gitcode.com/openharmony-sig/flutter_inappwebview)。| ⚠️ This repository has been archived. For the new address, please visit [flutter_inappwebview](https://gitcode.com/openharmony-sig/flutter_inappwebview).**
+>
+---
+>
 # inappwebview
 
 原始仓来源：https://github.com/pichillilorenzo/flutter_inappwebview
