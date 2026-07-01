@@ -17,16 +17,14 @@ version: 0.0.1
 homepage:
 
 environment:
-  sdk: '>=2.19.6 <3.0.0'
+  sdk: '>=2.19.6 <4.0.0'
   flutter: ">=2.5.0"
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_inappwebview_platform_interface:
-    git:
-      url: "https://gitee.com/openharmony-sig/flutter_inappwebview.git"
-      path: "flutter_inappwebview_platform_interface"
+    path: ../flutter_inappwebview_platform_interface
 
 
 dev_dependencies:
